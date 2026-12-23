@@ -17,7 +17,7 @@ It starts with the daily status record: a shared ledger every job writes one lin
 | [status-record-template.md](status-record-template.md) | The daily document every job writes one line to, and the rules for writing it |
 | [coverage-audit.md](coverage-audit.md) | The evening check that compares expected runs with Runs lines and lists the gaps |
 | [decision-request.md](decision-request.md) | The four-part format a job uses when only a person can unblock it |
-| [cloud-task-lessons.md](cloud-task-lessons.md) | Lessons from moving scheduled jobs between cloud environments, secrets and bot accounts |
+| [cloud-task-lessons.md](cloud-task-lessons.md) | Lessons from moving scheduled jobs between cloud environments, secrets and bot accounts, and from publishing from cloud sessions |
 
 ## How to use it
 
